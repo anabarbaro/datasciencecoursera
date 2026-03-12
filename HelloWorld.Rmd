@@ -1,0 +1,10 @@
+---
+title: "Hello_World"
+author: "Ana Rita Bárbaro"
+date: "2026-03-12"
+output: word_document
+---
+
+
+## This is a markdown file
+
